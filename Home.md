@@ -22,6 +22,11 @@ Magento 2.x version compatible
 
 `<block class="SY\Slider\Block\Slider" template="SY_Slider::slider.phtml" />`
 
+### JS Libraries Info
+
+* jQuery
+* bxSlider
+
 ### Release
 
 * Current version 0.0.2
