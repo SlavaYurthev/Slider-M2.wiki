@@ -1,0 +1,1 @@
+* [Marketplace](https://marketplace.magento.com/sy-slider.html)
