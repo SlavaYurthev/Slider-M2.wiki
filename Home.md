@@ -22,8 +22,10 @@ Magento 2.x version compatible
 
 ### XML Insert
 
-`<block class="SY\Slider\Block\Slider" template="SY_Slider::slider.phtml" />`
+`<block class="SY\Slider\Block\Slider" />`
+
 **Custom Filtering:**
+
 `<arguments>
     <argument name="ids" xsi:type="array">
         <item name="0" xsi:type="string">1</item>
