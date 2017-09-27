@@ -28,10 +28,15 @@ Magento 2.x version compatible
 
 `
 <arguments>
+
 	<argument name="ids" xsi:type="array">
+
 		<item name="0" xsi:type="string">your_item_id</item>
+
 		<item name="1" xsi:type="string">your_item_id</item>
+
 	</argument>
+
 </arguments>
 `
 
