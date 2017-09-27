@@ -16,11 +16,19 @@ Magento 2.x version compatible
 
 ### CMS Insert
 
-`{{block class="SY\\Slider\\Block\\Slider" template="SY_Slider::slider.phtml"}}`
+`{{block class="SY\\Slider\\Block\\Slider"}}`
+
+**Custom Filtering:** `ids="your_item_ids"`
 
 ### XML Insert
 
 `<block class="SY\Slider\Block\Slider" template="SY_Slider::slider.phtml" />`
+**Custom Filtering:**
+`<arguments>
+    <argument name="ids" xsi:type="array">
+        <item name="0" xsi:type="string">1</item>
+    </argument>
+</arguments>`
 
 ### JS Libraries Info
 
@@ -29,4 +37,4 @@ Magento 2.x version compatible
 
 ### Release
 
-* Current version 0.0.2
+* Current version 0.1.0
