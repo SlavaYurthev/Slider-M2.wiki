@@ -26,15 +26,15 @@ Magento 2.x version compatible
 
 **Custom Filtering:**
 
-`<arguments>
+`<arguments>`
 
-    <argument name="ids" xsi:type="array">
+`    <argument name="ids" xsi:type="array">`
 
-        <item name="0" xsi:type="string">1</item>
+`        <item name="0" xsi:type="string">1</item>`
 
-    </argument>
+`    </argument>`
 
-</arguments>`
+`</arguments>`
 
 ### JS Libraries Info
 
