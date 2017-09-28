@@ -18,7 +18,7 @@ Magento 2.x version compatible
 
 `{{block class="SY\\Slider\\Block\\Slider"}}`
 
-**Custom Filtering:** `ids="your_item_ids"`
+**Custom Filtering:** `ids="your_item_ids"` by commas separated
 
 ### XML Insert
 
