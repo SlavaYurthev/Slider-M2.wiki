@@ -14,6 +14,10 @@ Magento 2.x version compatible
 * Upload Images
 * Rotate Images
 
+### Insert
+
+Use Magento widgets. Select "Slider" Widget and set.
+
 ### CMS Insert
 
 `{{block class="SY\\Slider\\Block\\Slider"}}`
