@@ -16,7 +16,7 @@ Magento 2.x version compatible
 
 ### Insert
 
-Use Magento widgets. Select "Slider" Widget and set.
+Use Magento Widgets. Select "Slider" Widget And Set Him.
 
 ### CMS Insert
 
