@@ -39,6 +39,16 @@ Use Magento Widgets. Select "Slider" Widget And Set Him.
 </arguments>
 ```
 
+### Composer Installation via github
+
+`composer config repositories.sy-slider vcs git@github.com:SlavaYurthev/Slider-M2.git`
+
+`composer require sy/slider`
+
+`php bin/magento module:enable SY_Slider`
+
+`php bin/magento setup:upgrade`
+
 ### JS Libraries Info
 
 * jQuery
